@@ -1,0 +1,2 @@
+/data/designs/*.json
+!/data/designs/.gitkeep
